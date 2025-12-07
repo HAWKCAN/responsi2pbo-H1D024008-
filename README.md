@@ -49,5 +49,3 @@ Jawab Setiap file `Pengayaan.txt` di masing-masing file pengayaan, untuk pertany
 - **Error "cannot find symbol"**: Pastikan semua class sudah dikompilasi
 - **Error "class X is public, should be declared in a file named X.java"**: Periksa nama file dan nama class
 - **NoClassDefFoundError**: Pastikan menjalankan dari direktori yang benar
-
----
