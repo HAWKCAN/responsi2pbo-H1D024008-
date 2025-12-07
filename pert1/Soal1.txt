@@ -6,7 +6,9 @@ Umur (dalam tahun) - bertipe data bilangan bulat
 Berat badan (dalam kilogram) - bertipe data bilangan desimal
 Tinggi badan (dalam centimeter) - bertipe data bilangan desimal
 
-Selain itu, aplikasi memiliki satu nilai tetap yang sangat penting yaitu faktor aktivitas dengan nilai 1.2. Nilai ini merepresentasikan tingkat aktivitas sedentary (kurang aktif) dan merupakan standar dari tim medis. Karena ini adalah standar tetap, nilai ini tidak boleh diubah oleh siapapun, sehingga harus dibuat sebagai konstanta menggunakan kata kunci khusus di Java.
+Selain itu, aplikasi memiliki satu nilai tetap yang sangat penting yaitu faktor aktivitas dengan nilai 1.2. Nilai ini merepresentasikan tingkat aktivitas sedentary (kurang aktif) dan merupakan standar dari tim medis.
+ Karena ini adalah standar tetap, nilai ini tidak boleh diubah oleh siapapun, sehingga harus dibuat sebagai konstanta menggunakan kata kunci khusus di Java.
+ 
 Kemampuan Aplikasi
 Aplikasi ini memiliki empat kemampuan utama:
 1. Menghitung BMI (hitungBMI)

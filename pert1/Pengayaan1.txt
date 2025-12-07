@@ -7,3 +7,12 @@ Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek 
 Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
 
 Jawaban
+
+fungsi itu dia mengebmalikan nilai dalam return nya, kalau prosedur tidak ada pengembalian nilai , 
+final valirabel itu penting agar menjaga nilai yang memeang diinginkan tidak berubah , contoh nya nilai phi yaitu hanya ada 3,14 , jika bisa diubah ke 3,16 misal itu 
+mengakibatkan hasil sebuah perhitungan jadi tidak tepat, selain itu juga memudahkan konsistensi.
+jika kita mencoba merubah suatu niali final erorr yan gakan mucul adalah  error: cannot assign a value to final variable
+artinya variabel bertipe final tidak diizinkan atau tidak boleh diubah setelah pemberian nilai pertama
+
+konstanta dalam java umumnya adalah "public state final double faktorAktivitas =1.2;  "
+atau bisa disingkat menjadi final double faktorAktivitas =1.2; 
