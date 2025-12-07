@@ -1,9 +1,17 @@
-class Customer {
-    // TODO: Buatkan atribut
+public class Customer {
+    String NamaLengkap;
+    String Identitas;
+    int Totalbelanja;
 
-    // TODO: Sediakan constructor
+    Customer(String NamaLengkap, String Identitas, int Totalbelanja) {
+        this.NamaLengkap = NamaLengkap;
+        this.Identitas = Identitas;
+        this.Totalbelanja = Totalbelanja;
+    }
 
     void tampilkanInfo() {
-        // TODO: tampilkan data customer
+        System.out.print("Nama Lengkap: " + NamaLengkap + " | ") ;
+        System.out.print("Identitas: " + Identitas + " |  ");
+        System.out.println("Total Belanja: " + Totalbelanja);
     }
 }

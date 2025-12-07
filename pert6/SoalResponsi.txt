@@ -1,8 +1,13 @@
 I. Studi Kasus: Sistem Kendali Armada Kendaraan Galaksi
 
-Pada tahun 2140, Federasi Manusia Antar Galaksi (Intergalactic Human Federation) mengelola berbagai armada kendaraan canggih yang digunakan untuk misi perang, eksplorasi planet baru, dan perjalanan jarak jauh. Selama ini, pencatatan status dan perilaku setiap kendaraan masih dilakukan secara manual oleh teknisi galaksi, sehingga sering terjadi kesalahan dan ketidaksinkronan data.
+Pada tahun 2140, Federasi Manusia Antar Galaksi (Intergalactic Human Federation) mengelola berbagai
+ armada kendaraan canggih yang digunakan untuk misi perang, eksplorasi planet baru, dan perjalanan jarak jauh. 
+ Selama ini, pencatatan status dan perilaku setiap kendaraan masih dilakukan secara manual oleh teknisi galaksi,
+  sehingga sering terjadi kesalahan dan ketidaksinkronan data.
 
-Untuk itu, Federasi meminta seorang programmer sistem antariksa untuk membuat sebuah kerangka dasar pengelolaan kendaraan menggunakan konsep abstract class dan polimorfisme, sehingga semua jenis kendaraan bisa memiliki struktur dasar yang sama tetapi perilakunya dapat berbeda-beda sesuai karakteristiknya.	
+Untuk itu, Federasi meminta seorang programmer sistem antariksa untuk membuat sebuah kerangka dasar pengelolaan kendaraan 
+menggunakan konsep abstract class dan polimorfisme, sehingga semua jenis kendaraan bisa memiliki struktur dasar yang sama 
+tetapi perilakunya dapat berbeda-beda sesuai karakteristiknya.	
 
 II. Informasi Kendaraan Galaksi
 

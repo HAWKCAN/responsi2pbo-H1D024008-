@@ -6,3 +6,13 @@ Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
 3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
 4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
 5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+jawaban 
+1. interface digunaklan untuk mendefinisikan sebuah kontrak tentang method atau perilaku yang harus dimiliki oleh sebuah class yan gmengimplementasikannya tanpa menentukan bagaimana perilaku tersebut bekerja, maka dari itu method nya tanpa isi hanya sebatas method();
+2. karena interface hanyalah sebuah deklarasi method dalam 1 kontrak , jadi dia bisa punya banyak deklarasi method dalam 1 kontrak, yang bisa di implemen class sesuai keingingan , perilaku nya bebas sesuai class nya
+    ini juga diperlukan untuk memudahkan kita melakukan polimorfisme
+3. extends itu berarti dia mewariskan sesuatu bisa berupa variabel, atau pun method yan gbisa digunakan mengguanakn super , tetapi interface adalah sebuah kontrak menyatakan bahwa class ini harus mematuhi kontrak tertentu tapi bebas mengisi kontrak method tersebut dengan apa , yang penting dia mematuhi kontrak
+4. default method diperkenalkan agar, developer bisa menambahkan metode baru ke interface tanpa memaksa seluruh implementasi lama untuk memperbarui kode, jadi misal tidak memperbarui kode, dia mendapoatkan nilai default
+5. karena dalam inheritance dia itu mewariskan sifat bukan kontrak , contoh gampang nya sebuah member mewariskan sifat dari customer, jika dia juga mewariskan sifat dari yang lainnya misal admin , yang mana admin dan customer merupakan turunan dari 1 super class lainya  itu akan bentrok dan menimbulkan diamond problem 
+    karena class member akan bingung ini akan melakukan warisan dari siapa , tapi jika interface itu hanyalah sebuah kontrak yang mewariskan method , contoh ada class mahasiswa mengimplementasi interface login, interface logout, interface belanja dan lainnya
+    yan gakhirnya menyebabkan mahasiswa tersebut bisa login ,logout dan melakukan pembayaran

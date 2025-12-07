@@ -5,3 +5,12 @@ Jawablah pertanyaan berikut:
 3. Apa perbedaan override dan overload?
 4. Apa keuntungan menggunakan polimorfisme dalam sistem inventaris seperti contoh di atas?
 5. Bagaimana cara kerja dynamic dispatch pada Java saat memanggil method override?
+
+jawaban 
+1. polimorfisme adalah tekonik oop dimana 1 bentuk punya banyak bentuk , contoh 1 object dari  daftarMesin[0] = new mesinMotor("Honda Supra X", 125, "Bebek");
+    saat pemanggilan method dari object yan gdibuat itu dimaksud dengan polimorfisme 
+2. karena ada nya inheritance , mesin motor adalah Sebuah defaultMesin dan mesinTraktor juga merupakan Sebuah defaultMesin ,
+    jadi kita bisa menyimpan object apapun selagi merupakan keturunan dari super class yang sama;
+3. seperti yang sudah dijealskandi pert sebelum nya , override  itu terjadi antar class, dengan nama yang sama dan parameter yang sama juga, tapi overloading , itu terjadi di class yang sama , nama yang sama ,tapi parameter nya berbeda 
+4. simplenya adalah , membuat kode lebih mudah dibaca, lebih mudah di maintenance dan terlihat lebih rapih
+5. dynamic dispatch itu kayak mekanisme java buat milih method yang mana yang mau dijalankan berdasarkan object real nya.

@@ -9,3 +9,10 @@
 4. Bagaimana keyword super membantu membedakan atribut yang memiliki nama sama antara parent dan child?
 
 5. Mengapa pendekatan inheritance lebih efisien dibanding menyalin ulang seluruh atribut dan method ke dalam class Member?
+
+jawaban 
+ 1. untuk memanggil constructor superclass , jadi meskipun subclass udan mengextends superclass, constructor itu tidak diwariskan 
+ 2. untuk memanggil method dari superclass yang berisi default dari customer yang nantinya ditambahkan var khusus Member
+ 3. contoh dalam program tadi, subclass member itu mengextends super class (customer ) , dan dia mewariskan sifat nya ke subclass , namun untuk mengakses constructor dan method membutuhkan super ;
+ 4. untuk membedakan bahwa super itu memanggil apa , itu bisa berasal dari parameter misal super (parameter1, parameter2 ) ini memanggil constructor berparameter 2 , jika dengan super.tampilkanInfo , ini menampilkan method dari super class tersebut
+ 5. penggunaan inheritance lebih disarankan karena memudahkan dalam penggunaan ulang kode (reusable) , secara code juga lebih pendek dengan penggunaan super dan extends  

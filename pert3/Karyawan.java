@@ -1,13 +1,18 @@
 class Karyawan {
-    // Deklarasikan variabel/state dasar (nama, gajiPokok)
-    // Gunakan access modifier yang tepat agar bisa diakses oleh subclass (misal: protected)
-    
-    
-    // Constructor untuk inisialisasi nama dan gajiPokok
+    String Nama;
+    double GajiPokok;
+
+    Karyawan(String Nama, double GajiPokok) {
+        this.Nama = Nama;
+        this.GajiPokok = GajiPokok;
+    }
+
     
     
     // Method untuk menampilkan informasi dasar karyawan
     void tampilInfo() {
+        System.out.print("Nama: " + Nama +" | ");
+        System.out.print("Gaji Pokok: " + GajiPokok  );
         
     }
 }

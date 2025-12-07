@@ -6,3 +6,14 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 3. Apa tujuan penggunaan keyword "implements" pada sebuah class?
 4. Apakah sebuah class dapat mengimplementasikan lebih dari satu interface? Jelaskan dan berikan contoh sederhana.
 5. Jika sebuah class mengimplementasikan interface, apa yang terjadi jika class tersebut tidak mengimplementasikan semua method dari interface tersebut?
+
+jawaban 
+1. interface itu hampir mirip seperti abstract, bedanya interface hanya sebuah kontrak method yang tidak bisa dibuat object dan tidak bisa diisi selain method abstract sebagai kontrak,
+    lalu perbedaan antara interface dengan class biasa itu , jika class biasa itu bisa diisi variabel , method dan constructor , 
+    interface hanya bisa diisi oleh sebuah abstract method yang nantinya akan di implementasikan oleh class yang mengimplementasikannya
+2. karena lagi-lagi interface itu hanyalah sebuah kontrak , untuk menyatakan bahwa class yang mengimplementasikan harus dan wajib mengoverride method yan gada didalam
+    method yang dia deklarasikan tidak bisa diisi.
+3. mengimplementasikan interface , yang nantinya akan di override
+4. bisa , misal ada 2 interface dengan method yang berbeda, kita ingin sebuah class mempunyai ke 2 sifat dari interface tersebut , maka dilakukan 2 kali implement , itu adalah kelebihan dari interface ,  jika hanya mengandalkan abstract class dan class biasa itu hanya bisa dilakukan 1 klai pewarisan dari 1 class ke class lain 
+    solusinya adalah menggunakan interface
+5. akan terjadi error, karena pada dasarnya interface didesign agar mempermudah para pengembang untuk melakukan pewarisan terhadap sebuah class , jika ada 1 method dari interface tidak di override akan terjadi error

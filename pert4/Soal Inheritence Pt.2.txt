@@ -1,5 +1,7 @@
 [Deskripsi]
-Sebuah pusat perbelanjaan bernama "BelanjaRek" sedang mengembangkan sistem pencatatan pelanggan yang dapat mengenali perbedaan antara pelanggan biasa dan pelanggan yang sudah terdaftar sebagai anggota. Untuk membuat struktur data yang lebih rapi dan mudah dikembangkan, tim IT memutuskan menggunakan konsep pewarisan (inheritance).
+Sebuah pusat perbelanjaan bernama "BelanjaRek" sedang mengembangkan sistem pencatatan pelanggan yang dapat mengenali
+ perbedaan antara pelanggan biasa dan pelanggan yang sudah terdaftar sebagai anggota.
+  Untuk membuat struktur data yang lebih rapi dan mudah dikembangkan, tim IT memutuskan menggunakan konsep pewarisan (inheritance).
 
 [Dasar Informasi (Superclass)]
 Semua pelanggan yang tercatat pada sistem dikategorikan sebagai "Customer".

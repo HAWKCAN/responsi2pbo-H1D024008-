@@ -1,16 +1,17 @@
-// Gunakan keyword untuk mewarisi class Karyawan
-class Manajer ... {
-    // Deklarasikan variabel tambahan khusus Manajer (tunjangan)
-    
-    
-    // Constructor
-    // Tips: Gunakan 'super' untuk memanggil constructor parent
-    
-    
-    // Method Override tampilInfo
-    // Tips: Tampilkan info dasar, lalu tambahkan info tunjangan dan total gaji
+
+class Manajer extends Karyawan {
+    double Tunjangan;
+
+    Manajer(String Nama, double GajiPokok, double Tunjangan) {
+        super(Nama, GajiPokok);
+        this.Tunjangan = Tunjangan;
+    }
+
     @Override
     void tampilInfo() {
+        super.tampilInfo();
+        System.out.println(" | Tunjangan: " + Tunjangan );
+        System.out.println("Total Pendapata: " + (GajiPokok + Tunjangan));
         
     }
 }
